@@ -1,5 +1,7 @@
-# KOD-AS-STAN[toplama İşlemi.py](https://github.com/user-attachments/files/35571314/toplama.Islemi.py)
-sayi1=int("4")
-sayi2=int("7")
-toplam=sayi1+sayi2
-print("toplam:",toplam)
+[alan hesaplama.py](https://github.com/user-attachments/files/36290728/alan.hesaplama.py)
+kısakenar=int(input("kısakenargir"))
+uzunkenar=int(input("uzunkenargir"))
+alan=kısakenar*uzunkenar
+çevre=2*(kısakenar+uzunkenar)
+print(f"alan={alan})
+print(f"çevre={çevre})
